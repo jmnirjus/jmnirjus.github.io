@@ -101,6 +101,7 @@ h1{font-size:clamp(40px,6.4vw,76px);font-weight:800;letter-spacing:-.035em;line-
 /* facts strip */
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:28px;border-top:1px solid var(--line)}
 .fact{padding:16px 16px 16px 0;display:flex;flex-direction:column;gap:2px;min-width:0;border-bottom:1px solid var(--line)}
+.fact:last-child:nth-child(3n+2){grid-column:span 2}
 .fact b{font-family:var(--font-display);font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1;font-variant-numeric:tabular-nums}
 .fact span{font-size:13px;color:var(--muted)}
 
@@ -285,10 +286,9 @@ footer .lead-in{max-width:52ch;font-size:16px;margin-bottom:8px}
         </div>
         <div class="facts" role="list">
           <div class="fact" role="listitem"><b>3 × Q1</b><span>Q1 papers, first or co-first author</span></div>
-          <div class="fact" role="listitem"><b>4</b><span>peer-reviewed papers, first or sole author</span></div>
-          <div class="fact" role="listitem"><b>3,129</b><span>records screened across 11 databases</span></div>
-          <div class="fact" role="listitem"><b>46</b><span>sensor studies synthesised in review</span></div>
+          <div class="fact" role="listitem"><b>3</b><span>Springer Nature (BMC) journals, peer reviewer</span></div>
           <div class="fact" role="listitem"><b>2</b><span>international congress talks, 2026</span></div>
+          <div class="fact" role="listitem"><b>35+</b><span>districts covered in field surveys</span></div>
           <div class="fact" role="listitem"><b>USD 2,000</b><span>One Health project grant</span></div>
         </div>
         <div class="cta">
