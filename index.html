@@ -129,6 +129,9 @@ h1{font-size:clamp(40px,6.4vw,76px);font-weight:800;letter-spacing:-.035em;line-
 .pub .au{font-size:14px;color:var(--muted);margin:0 0 8px}
 .pub .au b{color:var(--fg);font-weight:600}
 .venue{font-family:var(--font-mono);font-size:12.5px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.role-tag{border:1px solid var(--teal);color:var(--teal);padding:1px 8px;border-radius:3px}
+.pub .note{display:inline-block;margin-left:6px;font-size:12.5px}
+.pub-note{font-family:var(--font-mono);font-size:12px;color:var(--muted);margin:14px 0 0}
 .venue em{font-style:normal;background:var(--tag);color:var(--tag-ink);padding:2px 8px;border-radius:3px;font-weight:500}
 
 /* experience */
@@ -153,6 +156,15 @@ h1{font-size:clamp(40px,6.4vw,76px);font-weight:800;letter-spacing:-.035em;line-
 .talk h4{font-family:var(--font-display);font-size:17px;font-weight:600;line-height:1.35;margin:0 0 4px}
 .talk p{font-size:14px;color:var(--muted);margin:0}
 
+/* reviewer */
+.reviewer-card{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;background:var(--tag);color:var(--tag-ink);border-radius:12px;padding:clamp(22px,4vw,36px)}
+.rv-year{font-family:var(--font-mono);font-size:12px;letter-spacing:.12em;font-weight:500;border:1.5px solid var(--tag-ink);border-radius:999px;padding:2px 10px;display:inline-block;margin-bottom:12px}
+.reviewer-card h3{font-size:clamp(22px,3vw,28px);font-weight:700;letter-spacing:-.01em;margin-bottom:8px}
+.reviewer-card p{margin:0;font-size:15.5px}
+.rv-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.rv-list li{background:var(--tag-ink);color:var(--tag);font-family:var(--font-mono);font-size:13.5px;padding:10px 14px;border-radius:6px}
+@media (max-width:700px){.reviewer-card{grid-template-columns:minmax(0,1fr)}}
+
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px 32px}
 .skill h3{font-family:var(--font-mono);font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;padding-bottom:8px;border-bottom:2px solid var(--tag);display:inline-block}
@@ -170,7 +182,7 @@ h1{font-size:clamp(40px,6.4vw,76px);font-weight:800;letter-spacing:-.035em;line-
 /* Research pipeline and illustrated fieldwork cards */
 .btn.cv{background:var(--tag);border-color:var(--tag);color:var(--tag-ink)}
 .btn svg{flex-shrink:0}
-.pipeline-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:20px}
+.pipeline-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
 .pipeline-card{display:flex;flex-direction:column;align-items:flex-start;padding:28px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:0 0 12px 12px;min-width:0}
 .pipeline-card h3{font-size:26px;line-height:1.2;margin:16px 0 12px}
 .pipeline-card p{color:var(--muted);margin:0 0 16px;font-size:15px}
@@ -229,6 +241,7 @@ footer .lead-in{max-width:52ch;font-size:16px;margin-bottom:8px}
       <a href="#fieldwork">Fieldwork</a>
       <a href="#experience">Experience</a>
       <a href="#honors">Honors</a>
+      <a href="#reviewer">Reviewer</a>
       <a href="#skills">Skills</a>
       <a href="#training">Training</a>
       <a href="#leadership">Leadership</a>
@@ -271,8 +284,8 @@ footer .lead-in{max-width:52ch;font-size:16px;margin-bottom:8px}
           <p>I am always open to research collaborations and new opportunities.</p>
         </div>
         <div class="facts" role="list">
-          <div class="fact" role="listitem"><b>3 × Q1</b><span>first-author Elsevier papers</span></div>
-          <div class="fact" role="listitem"><b>4</b><span>papers, first author on all</span></div>
+          <div class="fact" role="listitem"><b>3 × Q1</b><span>Q1 papers, first or co-first author</span></div>
+          <div class="fact" role="listitem"><b>4</b><span>peer-reviewed papers, first or sole author</span></div>
           <div class="fact" role="listitem"><b>3,129</b><span>records screened across 11 databases</span></div>
           <div class="fact" role="listitem"><b>46</b><span>sensor studies synthesised in review</span></div>
           <div class="fact" role="listitem"><b>2</b><span>international congress talks, 2026</span></div>
@@ -398,25 +411,25 @@ footer .lead-in{max-width:52ch;font-size:16px;margin-bottom:8px}
         <li class="pub">
           <div class="yr">2026</div>
           <div>
-            <h3>Ethnoveterinary herbal practices are associated with reduced within-farm antibiotic use and improved farm performance in commercial poultry in Bangladesh: A multi-district cross-sectional study</h3>
-            <p class="au"><b>Nirjus, J. M.</b>, Saha, M., &amp; Sarker, R.</p>
-            <div class="venue"><em>Journal of Ethnopharmacology (Elevier, Q1)</em><span>vol. 373, 122316</span><a href="https://doi.org/10.1016/j.jep.2026.122316" target="_blank" rel="noopener noreferrer">doi:10.1016/j.jep.2026.122316</a></div>
-          </div>
-        </li>
-        <li class="pub">
-          <div class="yr">2026</div>
-          <div>
             <h3>Computer vision for welfare monitoring in farmed ruminants: A scoping review of evidence, framework alignment, and deployment readiness</h3>
             <p class="au"><b>Nirjus, J. M.</b> &amp; Whittaker, A. L.</p>
-            <div class="venue"><em>animal (Elevier, Q1)</em><span>102002</span><a href="https://doi.org/10.1016/j.animal.2026.102002" target="_blank" rel="noopener noreferrer">doi:10.1016/j.animal.2026.102002</a></div>
+            <div class="venue"><em>animal (Elsevier, Q1)</em><span>vol. 20, 102002</span><span class="role-tag">First author</span><a href="https://doi.org/10.1016/j.animal.2026.102002" target="_blank" rel="noopener noreferrer">doi:10.1016/j.animal.2026.102002</a></div>
           </div>
         </li>
         <li class="pub">
-          <div class="yr">2026</div>
+          <div class="yr">2027</div>
+          <div>
+            <h3>Ethnoveterinary herbal practices are associated with reduced within-farm antibiotic use and improved farm performance in commercial poultry in Bangladesh: A multi-district cross-sectional study</h3>
+            <p class="au"><b>Nirjus, J. M.</b>, Saha, M., &amp; Sarker, R.</p>
+            <div class="venue"><em>Journal of Ethnopharmacology (Elsevier, Q1)</em><span>vol. 373, 122316</span><span class="role-tag">First author</span><a href="https://doi.org/10.1016/j.jep.2026.122316" target="_blank" rel="noopener noreferrer">doi:10.1016/j.jep.2026.122316</a></div>
+          </div>
+        </li>
+        <li class="pub">
+          <div class="yr">2027</div>
           <div>
             <h3>Antimicrobial use patterns, risk determinants, and farmer typologies in commercial poultry production in Bangladesh: A multidimensional cross-sectional analysis under the One Health framework</h3>
-            <p class="au"><b>Nirjus, J. M.</b>, Hasan, M. S., Islam, M., et al., Saha, M., &amp; Thomson, P.</p>
-            <div class="venue"><em>Preventive Veterinary Medicine (Elevier, Q1)</em><span>vol. 258, 107057</span><a href="https://doi.org/10.1016/j.prevetmed.2026.107057" target="_blank" rel="noopener noreferrer">doi:10.1016/j.prevetmed.2026.107057</a></div>
+            <p class="au"><b>Nirjus, J. M.</b>&dagger;, Hasan, M. S.&dagger;, Islam, M., et al., Saha, M., &amp; Thomson, P. <span class="note">&dagger; Equal contribution</span></p>
+            <div class="venue"><em>Preventive Veterinary Medicine (Elsevier, Q1)</em><span>vol. 258, 107057</span><span class="role-tag">Co-first author</span><a href="https://doi.org/10.1016/j.prevetmed.2026.107057" target="_blank" rel="noopener noreferrer">doi:10.1016/j.prevetmed.2026.107057</a></div>
           </div>
         </li>
         <li class="pub">
@@ -424,30 +437,38 @@ footer .lead-in{max-width:52ch;font-size:16px;margin-bottom:8px}
           <div>
             <h3>Cultural drivers of antimicrobial misuse: The impact of religious festivals on antibiotic use in ruminants in Bangladesh</h3>
             <p class="au"><b>Nirjus, J. M.</b></p>
-            <div class="venue"><em>Journal of Research in Veterinary Sciences</em><span>5(3), 302–316</span><a href="https://doi.org/10.5455/jrvs.20250711071818" target="_blank" rel="noopener noreferrer">doi:10.5455/jrvs.20250711071818</a></div>
+            <div class="venue"><em>Journal of Research in Veterinary Sciences</em><span>5(3), 302–316</span><span class="role-tag">Sole author</span><a href="https://doi.org/10.5455/jrvs.20250711071818" target="_blank" rel="noopener noreferrer">doi:10.5455/jrvs.20250711071818</a></div>
           </div>
         </li>
       </ol>
+      <p class="pub-note">Q1 = SCImago Journal Rank quartile.</p>
     </section>
 
     <section id="pipeline" aria-labelledby="pipeline-title">
       <div class="sec-head">
         <span class="label">Manuscripts in pipeline</span>
         <h2 id="pipeline-title">Ongoing Research</h2>
-        <p>Active investigations connecting sensor evidence with livestock welfare and population health.</p>
+        <p>Work in preparation connecting sensor evidence with livestock welfare and population health.</p>
       </div>
       <div class="pipeline-grid">
         <article class="pipeline-card">
-          <span class="label">01 · Scoping review</span>
-          <h3>Wearable Sensor Analytics for Precision Welfare</h3>
-          <p>Scoping review synthesizing sensor mechanics, TinyML/Edge-AI feasibility, and signal processing across 46 studies.</p>
-          <p class="project-note">AWCAN Lab · University of Adelaide collaboration</p>
+          <span class="label">01 · Book chapter</span>
+          <h3>Technologies to Measure and Monitor Sheep Health, Physiology and Behaviour</h3>
+          <p>Book chapter on advances in the use of technologies to measure and monitor sheep health, physiology and behaviour.</p>
+          <p class="project-note">With A. L. Whittaker · University of Adelaide</p>
+          <ul class="project-tags" aria-label="Themes"><li>Sheep</li><li>Monitoring technology</li><li>Welfare</li></ul>
+        </article>
+        <article class="pipeline-card">
+          <span class="label">02 · Scoping review</span>
+          <h3>Machine Learning and TinyML in Livestock Behavioural Analytics Using Wearable Sensors</h3>
+          <p>Scoping review synthesising sensor mechanics, TinyML/Edge-AI feasibility and signal-processing architectures across 46 studies.</p>
+          <p class="project-note">With A. L. Whittaker · University of Adelaide</p>
           <ul class="project-tags" aria-label="Methods"><li>Wearable sensors</li><li>TinyML / Edge AI</li><li>Evidence synthesis</li></ul>
         </article>
         <article class="pipeline-card">
-          <span class="label">02 · Epidemiological study</span>
+          <span class="label">03 · Epidemiological study</span>
           <h3>AMR Risk Profile in Border vs. Non-Border Livestock Corridors</h3>
-          <p>Multi-center epidemiological study analyzing transboundary antimicrobial resistance dynamics in Bangladesh.</p>
+          <p>Multi-center epidemiological study analysing transboundary antimicrobial resistance dynamics in Bangladesh.</p>
           <p class="project-note">Bangladesh · Livestock corridors</p>
           <ul class="project-tags" aria-label="Research themes"><li>One Health</li><li>AMR</li><li>Field epidemiology</li></ul>
         </article>
@@ -488,8 +509,8 @@ footer .lead-in{max-width:52ch;font-size:16px;margin-bottom:8px}
             <h3>Student Research Collaborator: AI, Animal Welfare &amp; Computer Vision</h3>
             <p class="org">With Assoc. Prof. Alexandra L. Whittaker, University of Adelaide, Australia</p>
             <ul>
-              <li>Contributed to a PRISMA-ScR scoping review of 3,129 records across 11 databases on computer vision in farmed ruminants. Led evidence synthesis and manuscript drafting; published in <em>animal</em>.</li>
-              <li>Synthesising sensor mechanics, TinyML and edge-AI feasibility, and signal-processing architectures across 46 studies for a review on wearable sensor analytics.</li>
+              <li>Led evidence synthesis and manuscript drafting for a PRISMA-ScR scoping review of computer vision in farmed ruminants (3,129 records, 11 databases), published in <em>animal</em>.</li>
+              <li>Synthesising evidence on wearable-sensor analytics, TinyML feasibility and signal-processing architectures for a second review.</li>
             </ul>
           </div>
         </article>
@@ -499,18 +520,19 @@ footer .lead-in{max-width:52ch;font-size:16px;margin-bottom:8px}
             <h3>Student Research Collaborator: One Health, AMR &amp; Epidemiology</h3>
             <p class="org">With Asst. Prof. Mousumi Saha, Gazipur Agricultural University</p>
             <ul>
-              <li>Co-led two multi-district cross-sectional field studies on ethnoveterinary practices and antimicrobial use in commercial poultry. Lead papers published in <em>Journal of Ethnopharmacology</em> and <em>Preventive Veterinary Medicine</em>.</li>
-              <li>Supporting data processing, epidemiological modelling and literature synthesis for studies on zoonotic risk factors and bovine health.</li>
+              <li>Co-led two multi-district cross-sectional studies of ethnoveterinary practices and antimicrobial use in commercial poultry, resulting in one first-author and one co-first-author paper.</li>
+              <li>Served as lead quantitative analyst: data curation, statistical modelling (multivariable regression, cluster analysis, exploratory machine learning with SHAP in Python) and manuscript drafting.</li>
+              <li>Contributed to questionnaire design and KoboToolbox field data collection.</li>
             </ul>
           </div>
         </article>
         <article class="role">
-          <div class="when">2026 – Present</div>
+          <div class="when">Jun – Nov 2026</div>
           <div>
             <h3>Co-Investigator: OneHealthVillage Project</h3>
             <p class="org">Funded by SEAOHUN, Chevron &amp; FAO (UN). Supervisor: Prof. Dr. Farzana Islam Rume, PSTU</p>
             <ul>
-              <li>Supporting a community One Health intervention in Babuganj, Barishal, covering AMR awareness and zoonotic risk through behavioural surveys and courtyard-based education.</li>
+              <li>Delivered a community-based AMR and zoonotic-risk intervention in Babuganj, Barishal, using behavioural surveys and courtyard education.</li>
             </ul>
           </div>
         </article>
@@ -554,6 +576,25 @@ footer .lead-in{max-width:52ch;font-size:16px;margin-bottom:8px}
       </div>
     </section>
 
+    <section id="reviewer">
+      <div class="sec-head">
+        <span class="label">Peer review service</span>
+        <h2>Reviewer</h2>
+      </div>
+      <article class="reviewer-card">
+        <div class="rv-main">
+          <span class="rv-year">2026</span>
+          <h3>Reviewer, Springer Nature (BMC) journals</h3>
+          <p>Invited to review manuscripts for three peer-reviewed journals, one manuscript each.</p>
+        </div>
+        <ul class="rv-list">
+          <li>BMC Veterinary Research</li>
+          <li>BMC Public Health</li>
+          <li>Agriculture &amp; Food Security</li>
+        </ul>
+      </article>
+    </section>
+
     <section id="skills">
       <div class="sec-head">
         <span class="label">Skills &amp; methods</span>
@@ -563,9 +604,8 @@ footer .lead-in{max-width:52ch;font-size:16px;margin-bottom:8px}
         <div class="skill"><h3>Programming</h3><ul><li>Python</li><li>SQL</li><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>Scikit-learn</li><li>PyTorch</li></ul></div>
         <div class="skill"><h3>AI &amp; vision</h3><ul><li>Computer vision</li><li>Object detection</li><li>Behaviour recognition</li></ul></div>
         <div class="skill"><h3>Signals &amp; sensors</h3><ul><li>Time-series analysis</li><li>Signal processing</li><li>Wearable sensor data</li></ul></div>
-        <div class="skill"><h3>Statistics</h3><ul><li>SPSS</li><li>Logistic regression</li><li>Cluster analysis</li><li>Excel</li></ul></div>
+        <div class="skill"><h3>Statistics</h3><ul><li>SPSS</li><li>Logistic &amp; linear regression</li><li>Cluster analysis</li><li>Exploratory ML (SHAP)</li><li>Excel</li></ul></div>
         <div class="skill"><h3>Research tools</h3><ul><li>Covidence</li><li>PRISMA-ScR</li><li>Overleaf (LaTeX)</li><li>KoboToolbox</li></ul></div>
-        <div class="skill"><h3>Bioinformatics</h3><ul><li>Sequence alignment</li><li>Basic genomic data analysis</li></ul></div>
       </div>
     </section>
 
@@ -575,7 +615,6 @@ footer .lead-in{max-width:52ch;font-size:16px;margin-bottom:8px}
         <h2>Training</h2>
       </div>
       <ul class="list">
-        <li><span class="k">2026</span><span>Genomics &amp; Computational Biology<small>Algorithms for DNA Sequencing; Python for Genomic Data Science · Johns Hopkins University, Coursera</small></span></li>
         <li><span class="k">2025</span><span>Animal Behaviour &amp; Welfare<small>Animal Behaviour and Welfare; Animal Welfare in the Clinic · University of Edinburgh</small></span></li>
         <li><span class="k">2025</span><span>Data Science &amp; AI<small>Data Analysis with Python; Python for Data Science, AI &amp; Development · IBM, Coursera</small></span></li>
         <li><span class="k">2025</span><span>Scientific Writing<small>Writing in the Sciences · Stanford University</small></span></li>
@@ -588,11 +627,11 @@ footer .lead-in{max-width:52ch;font-size:16px;margin-bottom:8px}
         <h2>Leadership</h2>
       </div>
       <ul class="list lead">
-        <li><span>Founder, <b>Animal Cortex</b><small>Science communication platform for animal AI and welfare</small></span><span class="k">Jul 2025 – Present</span></li>
-        <li><span>Associate Member, Overseas Studies Team, <b>PSTU Research Society</b></span><span class="k">Dec 2025 – Present</span></li>
-        <li><span>Executive Member, Volunteer &amp; Logistics, <b>Bioinformatics Club, PSTU</b></span><span class="k">Aug 2025 – Present</span></li>
+        <li><span>Founder, <b>Animal Cortex</b><small>Science communication on AI and animal welfare</small></span><span class="k">Jul 2025 – Present</span></li>
         <li><span>Assistant Organizing Secretary, <b>VASA</b> (Vet Sci &amp; AH Students' Association)</span><span class="k">Jul 2026 – Present</span></li>
-        <li><span>Founder, <b>Blood Warriors Society</b>; Assistant Campus Ambassador, WSDA NZ<small>Community outreach</small></span><span class="k">Community</span></li>
+        <li><span>Associate Member, Overseas Studies Team, <b>PSTU Research Society</b></span><span class="k">Dec 2025 – Present</span></li>
+        <li><span>Assistant IT Secretary, <b>MVSA</b></span><span class="k">Student body</span></li>
+        <li><span>Founder, <b>Blood Warriors Society</b><small>Community outreach</small></span><span class="k">Community</span></li>
       </ul>
     </section>
 
